@@ -1,0 +1,16 @@
+{
+  "name": "products-typescript",
+  "version": "1.0.0",
+  "description": "Concurrently run both frontend and backend",
+  "license": "ISC",
+  "author": "Pritam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "seed": "npm run seed --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.4"
+  }
+}
