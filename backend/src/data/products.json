@@ -1,0 +1,1202 @@
+[
+  {
+    "title": "Essence Mascara Lash Princess",
+    "description": "Popular mascara known for volumizing and lengthening effects.",
+    "price": 9.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Eyeshadow Palette with Mirror",
+    "description": "Versatile palette with rich pigmented colors and a built-in mirror.",
+    "price": 19.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Powder Canister",
+    "description": "Lightweight setting powder for a smooth, matte finish.",
+    "price": 14.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Red Lipstick",
+    "description": "Bold and vibrant red lipstick with long-lasting formula.",
+    "price": 12.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Red Nail Polish",
+    "description": "Classic red nail polish with chip-resistant formula.",
+    "price": 8.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Calvin Klein CK One",
+    "description": "Classic unisex fragrance with fresh citrus notes.",
+    "price": 49.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Chanel Coco Noir Eau De Parfum",
+    "description": "Elegant fragrance with dark and mysterious notes.",
+    "price": 129.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Dior J'adore",
+    "description": "Luxurious floral fragrance with a timeless appeal.",
+    "price": 89.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Dolce Shine Eau de Toilette",
+    "description": "Bright and playful scent with fruity floral notes.",
+    "price": 69.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Gucci Bloom Eau de Parfum",
+    "description": "Floral fragrance inspired by a blooming garden.",
+    "price": 79.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Annibale Colombo Bed",
+    "description": "Elegant bed frame with premium upholstery.",
+    "price": 1899.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Annibale Colombo Sofa",
+    "description": "Luxury sofa with Italian craftsmanship.",
+    "price": 2499.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Bedside Table African Cherry",
+    "description": "Solid wood bedside table with drawer.",
+    "price": 299.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "description": "Classic executive chair with modern design.",
+    "price": 499.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Wooden Bathroom Sink With Mirror",
+    "description": "Elegant wooden sink cabinet with matching mirror.",
+    "price": 799.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Apple",
+    "description": "Fresh red apples, sourced from local farms.",
+    "price": 1.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Beef Steak",
+    "description": "Premium cut beef steak, perfect for grilling.",
+    "price": 12.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Cat Food",
+    "description": "Nutritious cat food for daily feeding.",
+    "price": 8.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Chicken Meat",
+    "description": "Fresh boneless chicken breast.",
+    "price": 9.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Cooking Oil",
+    "description": "Pure refined cooking oil for everyday use.",
+    "price": 4.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Cucumber",
+    "description": "Fresh garden cucumbers, crisp and refreshing.",
+    "price": 1.49,
+    "category": "groceries"
+  },
+  {
+    "title": "Dog Food",
+    "description": "Complete nutrition dry dog food.",
+    "price": 10.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Eggs",
+    "description": "Farm fresh free-range eggs.",
+    "price": 3.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Fish Steak",
+    "description": "Premium salmon steak fillet.",
+    "price": 14.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Green Bell Pepper",
+    "description": "Fresh green bell peppers, crisp and flavorful.",
+    "price": 1.29,
+    "category": "groceries"
+  },
+  {
+    "title": "Green Chili Pepper",
+    "description": "Fresh hot green chili peppers.",
+    "price": 0.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Honey Jar",
+    "description": "Pure natural honey in a glass jar.",
+    "price": 6.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Ice Cream",
+    "description": "Creamy vanilla ice cream tub.",
+    "price": 5.49,
+    "category": "groceries"
+  },
+  {
+    "title": "Juice",
+    "description": "Fresh squeezed orange juice.",
+    "price": 3.49,
+    "category": "groceries"
+  },
+  {
+    "title": "Kiwi",
+    "description": "Sweet and tangy kiwi fruits.",
+    "price": 2.49,
+    "category": "groceries"
+  },
+  {
+    "title": "Lemon",
+    "description": "Fresh ripe lemons.",
+    "price": 0.89,
+    "category": "groceries"
+  },
+  {
+    "title": "Milk",
+    "description": "Full cream fresh cow milk.",
+    "price": 2.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Mulberry",
+    "description": "Fresh organic mulberries.",
+    "price": 3.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Nescafe Coffee",
+    "description": "Classic instant coffee blend.",
+    "price": 7.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Potatoes",
+    "description": "Fresh farm potatoes.",
+    "price": 1.99,
+    "category": "groceries"
+  },
+  {
+    "title": "Decoration Skull",
+    "description": "Spooky skull decoration for home.",
+    "price": 14.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Flower Pot",
+    "description": "Ceramic flower pot with drainage hole.",
+    "price": 9.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Flying Wooden Bird",
+    "description": "Handcrafted wooden bird wall decoration.",
+    "price": 19.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "LED String Lights",
+    "description": "Warm white LED fairy lights for decoration.",
+    "price": 12.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Metal Wall Art",
+    "description": "Modern abstract metal wall art piece.",
+    "price": 49.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Bamboo Cutting Board",
+    "description": "Eco-friendly bamboo cutting board.",
+    "price": 19.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Black Whisk",
+    "description": "Stainless steel whisk with black handle.",
+    "price": 7.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Blender",
+    "description": "High power countertop blender.",
+    "price": 39.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Electric Kettle",
+    "description": "Fast boil electric kettle with temperature control.",
+    "price": 29.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Knife Set",
+    "description": "Professional 6-piece kitchen knife set.",
+    "price": 59.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Non-Stick Pan",
+    "description": "Premium non-stick frying pan.",
+    "price": 34.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Toaster",
+    "description": "2-slice toaster with browning control.",
+    "price": 24.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Apple MacBook Pro 14",
+    "description": "M3 Pro chip, 18GB RAM, 512GB SSD.",
+    "price": 1999.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Asus Zenbook Pro",
+    "description": "OLED display, Intel Core i9, 32GB RAM.",
+    "price": 1499.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Dell XPS 15",
+    "description": "4K OLED display, Intel Core i7, 16GB RAM.",
+    "price": 1299.99,
+    "category": "laptops"
+  },
+  {
+    "title": "HP Pavilion 15",
+    "description": "AMD Ryzen 7, 16GB RAM, 512GB SSD.",
+    "price": 799.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Lenovo ThinkPad X1",
+    "description": "Business laptop with Intel Core i7, 16GB RAM.",
+    "price": 1199.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Microsoft Surface Pro",
+    "description": "2-in-1 laptop with Intel Core i5, 8GB RAM.",
+    "price": 999.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Casual Linen Shirt",
+    "description": "Lightweight linen shirt for casual wear.",
+    "price": 29.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Classic Oxford Shirt",
+    "description": "Button-down Oxford shirt in classic fit.",
+    "price": 39.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Denim Shirt",
+    "description": "Casual denim shirt with chest pockets.",
+    "price": 34.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Flannel Plaid Shirt",
+    "description": "Warm flannel shirt in plaid pattern.",
+    "price": 44.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Polo Shirt",
+    "description": "Classic polo shirt in pique fabric.",
+    "price": 24.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Slim Fit Dress Shirt",
+    "description": "Formal slim fit shirt for office wear.",
+    "price": 49.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Casual Leather Sneakers",
+    "description": "Comfortable leather sneakers for daily wear.",
+    "price": 69.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Classic Oxford Shoes",
+    "description": "Formal leather Oxford shoes.",
+    "price": 89.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Running Shoes",
+    "description": "Lightweight running shoes with cushioned sole.",
+    "price": 79.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Slip-On Loafers",
+    "description": "Comfortable slip-on loafers in suede.",
+    "price": 59.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Sports Trainers",
+    "description": "High performance sports training shoes.",
+    "price": 99.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Brown Leather Belt Watch",
+    "description": "Classic watch with brown leather strap.",
+    "price": 89.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Casio Digital Watch",
+    "description": "Durable digital watch with multiple functions.",
+    "price": 49.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Fossil Chronograph Watch",
+    "description": "Stylish chronograph watch with stainless steel case.",
+    "price": 129.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Rolex Submariner",
+    "description": "Luxury dive watch with automatic movement.",
+    "price": 8999.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Seiko Automatic Watch",
+    "description": "Classic automatic watch with day-date display.",
+    "price": 199.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Apple AirPods Max",
+    "description": "Premium over-ear headphones with ANC.",
+    "price": 549.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Phone Case iPhone 15",
+    "description": "Protective case for iPhone 15.",
+    "price": 19.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "PopSocket Phone Grip",
+    "description": "Collapsible grip and stand for phones.",
+    "price": 14.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Portable Charger 20000mAh",
+    "description": "High capacity power bank with fast charging.",
+    "price": 39.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "USB-C Hub",
+    "description": "7-in-1 USB-C hub with HDMI and card reader.",
+    "price": 49.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Wireless Charger Pad",
+    "description": "15W fast wireless charging pad.",
+    "price": 29.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Harley Davidson Street 750",
+    "description": "Urban cruiser motorcycle with V-twin engine.",
+    "price": 7999.99,
+    "category": "motorcycle"
+  },
+  {
+    "title": "Honda CB Hornet 160R",
+    "description": "Sporty commuter bike with fuel injection.",
+    "price": 3999.99,
+    "category": "motorcycle"
+  },
+  {
+    "title": "Royal Enfield Classic 350",
+    "description": "Classic retro motorcycle with modern features.",
+    "price": 5499.99,
+    "category": "motorcycle"
+  },
+  {
+    "title": "Yamaha MT-15",
+    "description": "Aggressive naked streetfighter motorcycle.",
+    "price": 4499.99,
+    "category": "motorcycle"
+  },
+  {
+    "title": "Aloe Vera Moisturizer",
+    "description": "Soothing aloe vera moisturizer for sensitive skin.",
+    "price": 14.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Face Wash Gel",
+    "description": "Deep cleansing face wash gel.",
+    "price": 9.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Retinol Serum",
+    "description": "Anti-aging retinol serum for smoother skin.",
+    "price": 34.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "SPF 50 Sunscreen",
+    "description": "Broad spectrum SPF 50 sunscreen lotion.",
+    "price": 19.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Vitamin C Serum",
+    "description": "Brightening vitamin C serum for glowing skin.",
+    "price": 24.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Apple iPhone 15",
+    "description": "Latest iPhone with A16 Bionic chip.",
+    "price": 999.99,
+    "category": "smartphones"
+  },
+  {
+    "title": "Google Pixel 8",
+    "description": "Pure Android experience with Google AI features.",
+    "price": 699.99,
+    "category": "smartphones"
+  },
+  {
+    "title": "OnePlus 12",
+    "description": "Flagship killer with Snapdragon 8 Gen 3.",
+    "price": 799.99,
+    "category": "smartphones"
+  },
+  {
+    "title": "Samsung Galaxy S24 Ultra",
+    "description": "Premium Android with S Pen and 200MP camera.",
+    "price": 1299.99,
+    "category": "smartphones"
+  },
+  {
+    "title": "Xiaomi 14 Pro",
+    "description": "Leica camera system with fast charging.",
+    "price": 899.99,
+    "category": "smartphones"
+  },
+  {
+    "title": "Badminton Racket Set",
+    "description": "Complete badminton set for recreational play.",
+    "price": 29.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Basketball",
+    "description": "Official size indoor outdoor basketball.",
+    "price": 34.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Cycling Helmet",
+    "description": "Lightweight cycling helmet with ventilation.",
+    "price": 49.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Gym Gloves",
+    "description": "Padded gym gloves for weight training.",
+    "price": 19.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Jump Rope",
+    "description": "Speed jump rope with ball bearings.",
+    "price": 14.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Resistance Bands Set",
+    "description": "Set of 5 resistance bands for home workouts.",
+    "price": 24.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Yoga Mat",
+    "description": "Non-slip yoga mat with carrying strap.",
+    "price": 29.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Aviator Sunglasses",
+    "description": "Classic aviator sunglasses with UV protection.",
+    "price": 39.99,
+    "category": "sunglasses"
+  },
+  {
+    "title": "Cat Eye Sunglasses",
+    "description": "Retro cat eye sunglasses for women.",
+    "price": 29.99,
+    "category": "sunglasses"
+  },
+  {
+    "title": "Polarized Wayfarer",
+    "description": "Polarized wayfarer sunglasses for outdoor use.",
+    "price": 49.99,
+    "category": "sunglasses"
+  },
+  {
+    "title": "Round Frame Sunglasses",
+    "description": "Vintage round frame sunglasses.",
+    "price": 24.99,
+    "category": "sunglasses"
+  },
+  {
+    "title": "Apple iPad Pro 12.9",
+    "description": "M2 chip iPad with Liquid Retina XDR display.",
+    "price": 1099.99,
+    "category": "tablets"
+  },
+  {
+    "title": "Amazon Fire HD 10",
+    "description": "10 inch tablet with 32GB storage.",
+    "price": 149.99,
+    "category": "tablets"
+  },
+  {
+    "title": "Lenovo Tab P12",
+    "description": "12 inch tablet with 2K display.",
+    "price": 499.99,
+    "category": "tablets"
+  },
+  {
+    "title": "Samsung Galaxy Tab S9",
+    "description": "Premium Android tablet with S Pen.",
+    "price": 799.99,
+    "category": "tablets"
+  },
+  {
+    "title": "Crop Top",
+    "description": "Casual cropped top in cotton fabric.",
+    "price": 19.99,
+    "category": "tops"
+  },
+  {
+    "title": "Graphic Tee",
+    "description": "Printed graphic t-shirt in soft cotton.",
+    "price": 24.99,
+    "category": "tops"
+  },
+  {
+    "title": "Ribbed Tank Top",
+    "description": "Fitted ribbed tank top.",
+    "price": 14.99,
+    "category": "tops"
+  },
+  {
+    "title": "Striped Polo Top",
+    "description": "Classic striped polo shirt for women.",
+    "price": 29.99,
+    "category": "tops"
+  },
+  {
+    "title": "Wrap Blouse",
+    "description": "Elegant wrap blouse with V-neck.",
+    "price": 34.99,
+    "category": "tops"
+  },
+  {
+    "title": "Floral Midi Dress",
+    "description": "Feminine floral print midi dress.",
+    "price": 49.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Little Black Dress",
+    "description": "Classic little black dress for evenings.",
+    "price": 59.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Maxi Boho Dress",
+    "description": "Flowy boho maxi dress with tassels.",
+    "price": 54.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Shirt Dress",
+    "description": "Casual button-down shirt dress.",
+    "price": 44.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Summer Wrap Dress",
+    "description": "Light wrap dress perfect for summer.",
+    "price": 39.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Diamond Stud Earrings",
+    "description": "Classic diamond stud earrings in gold.",
+    "price": 199.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Gold Bangle Bracelet",
+    "description": "Elegant gold bangle bracelet.",
+    "price": 89.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Pearl Necklace",
+    "description": "Classic freshwater pearl necklace.",
+    "price": 149.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Rose Gold Ring",
+    "description": "Delicate rose gold ring with gemstone.",
+    "price": 79.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Silver Charm Bracelet",
+    "description": "Sterling silver charm bracelet.",
+    "price": 59.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Ankle Strap Heels",
+    "description": "Elegant ankle strap heels for formal wear.",
+    "price": 69.99,
+    "category": "womens-shoes"
+  },
+  {
+    "title": "Ballet Flats",
+    "description": "Comfortable ballet flats in leather.",
+    "price": 49.99,
+    "category": "womens-shoes"
+  },
+  {
+    "title": "Block Heel Boots",
+    "description": "Chunky block heel ankle boots.",
+    "price": 89.99,
+    "category": "womens-shoes"
+  },
+  {
+    "title": "Platform Sneakers",
+    "description": "Trendy platform sneakers.",
+    "price": 79.99,
+    "category": "womens-shoes"
+  },
+  {
+    "title": "Slip-On Mules",
+    "description": "Easy slip-on mule sandals.",
+    "price": 44.99,
+    "category": "womens-shoes"
+  },
+  {
+    "title": "Ceramic Table Lamp",
+    "description": "Decorative ceramic table lamp with shade.",
+    "price": 49.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Scented Candle Set",
+    "description": "Set of 3 scented soy wax candles.",
+    "price": 24.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Wall Clock",
+    "description": "Modern minimalist wall clock.",
+    "price": 34.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Photo Frame Set",
+    "description": "Set of 5 matching photo frames.",
+    "price": 29.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Throw Pillow Set",
+    "description": "Set of 4 decorative throw pillows.",
+    "price": 39.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Woven Wall Hanging",
+    "description": "Boho woven wall hanging decoration.",
+    "price": 27.99,
+    "category": "home-decoration"
+  },
+  {
+    "title": "Foundation Brush",
+    "description": "Professional foundation brush for flawless application.",
+    "price": 16.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Contour Palette",
+    "description": "Multi-shade contour and highlight palette.",
+    "price": 22.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Setting Spray",
+    "description": "Long-lasting makeup setting spray.",
+    "price": 11.99,
+    "category": "beauty"
+  },
+  {
+    "title": "BB Cream SPF 30",
+    "description": "Lightweight BB cream with sun protection.",
+    "price": 17.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Gel Eyeliner",
+    "description": "Waterproof gel eyeliner for precise lines.",
+    "price": 13.99,
+    "category": "beauty"
+  },
+  {
+    "title": "Yoga Block Set",
+    "description": "Set of 2 foam yoga blocks for support.",
+    "price": 18.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Water Bottle 1L",
+    "description": "Insulated stainless steel water bottle.",
+    "price": 22.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Foam Roller",
+    "description": "High density foam roller for muscle recovery.",
+    "price": 27.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Dumbbell Set 10kg",
+    "description": "Adjustable dumbbell set for home gym.",
+    "price": 59.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Fitness Tracker Band",
+    "description": "Smart fitness band with heart rate monitor.",
+    "price": 49.99,
+    "category": "sports-accessories"
+  },
+  {
+    "title": "Wireless Earbuds",
+    "description": "True wireless earbuds with noise cancellation.",
+    "price": 79.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Phone Stand",
+    "description": "Adjustable aluminum phone and tablet stand.",
+    "price": 17.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Screen Protector",
+    "description": "Tempered glass screen protector pack of 2.",
+    "price": 9.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Car Phone Mount",
+    "description": "Universal magnetic car phone mount.",
+    "price": 14.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Fast Charger 65W",
+    "description": "65W GaN fast charger with USB-C.",
+    "price": 34.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Dining Table Set",
+    "description": "6-seater solid wood dining table set.",
+    "price": 1299.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Bookshelf",
+    "description": "5-tier wooden bookshelf.",
+    "price": 149.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Office Chair",
+    "description": "Ergonomic mesh office chair with lumbar support.",
+    "price": 249.99,
+    "category": "furniture"
+  },
+  {
+    "title": "TV Stand",
+    "description": "Modern TV stand with storage drawers.",
+    "price": 199.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Wardrobe",
+    "description": "3-door sliding wardrobe with mirror.",
+    "price": 699.99,
+    "category": "furniture"
+  },
+  {
+    "title": "Vanilla Perfume",
+    "description": "Warm vanilla and amber fragrance.",
+    "price": 59.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Oud Wood Cologne",
+    "description": "Rich oud wood and sandalwood cologne.",
+    "price": 99.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Fresh Aqua Cologne",
+    "description": "Light aquatic fragrance for men.",
+    "price": 44.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Rose Perfume",
+    "description": "Classic rose and peony floral perfume.",
+    "price": 74.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Musk Body Spray",
+    "description": "Long-lasting white musk body spray.",
+    "price": 19.99,
+    "category": "fragrances"
+  },
+  {
+    "title": "Toner Pads",
+    "description": "Exfoliating toner pads with AHA and BHA.",
+    "price": 21.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Hyaluronic Acid Serum",
+    "description": "Hydrating serum with hyaluronic acid complex.",
+    "price": 28.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Eye Cream",
+    "description": "Anti-dark circle and puffiness eye cream.",
+    "price": 31.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Clay Face Mask",
+    "description": "Deep cleansing kaolin clay face mask.",
+    "price": 16.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Night Cream",
+    "description": "Nourishing overnight repair cream.",
+    "price": 26.99,
+    "category": "skin-care"
+  },
+  {
+    "title": "Casserole Dish",
+    "description": "Ceramic casserole dish with lid.",
+    "price": 44.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Salad Bowl Set",
+    "description": "Set of 3 stainless steel salad bowls.",
+    "price": 27.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Spice Rack",
+    "description": "Rotating spice rack with 12 jars.",
+    "price": 34.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Coffee Maker",
+    "description": "12-cup programmable coffee maker.",
+    "price": 49.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Air Fryer",
+    "description": "5L digital air fryer with 8 presets.",
+    "price": 79.99,
+    "category": "kitchen-accessories"
+  },
+  {
+    "title": "Sony WH-1000XM5",
+    "description": "Industry leading noise cancelling headphones.",
+    "price": 349.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "MagSafe Wallet",
+    "description": "Magnetic wallet for iPhone 12 and above.",
+    "price": 39.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Selfie Ring Light",
+    "description": "LED ring light with phone holder.",
+    "price": 22.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Bluetooth Keyboard",
+    "description": "Slim bluetooth keyboard for tablets.",
+    "price": 44.99,
+    "category": "mobile-accessories"
+  },
+  {
+    "title": "Laptop Sleeve 15 inch",
+    "description": "Protective neoprene laptop sleeve.",
+    "price": 19.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Laptop Stand",
+    "description": "Adjustable aluminum laptop stand.",
+    "price": 29.99,
+    "category": "laptops"
+  },
+  {
+    "title": "External SSD 1TB",
+    "description": "Portable USB-C external SSD drive.",
+    "price": 99.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Cooling Pad",
+    "description": "Laptop cooling pad with dual fans.",
+    "price": 24.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Mechanical Keyboard",
+    "description": "Compact mechanical keyboard with RGB.",
+    "price": 79.99,
+    "category": "laptops"
+  },
+  {
+    "title": "Analog Gold Watch",
+    "description": "Classic analog watch with gold tone case.",
+    "price": 149.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Smart Watch Series 9",
+    "description": "Latest smartwatch with health tracking.",
+    "price": 399.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Titanium Sport Watch",
+    "description": "Lightweight titanium sport watch.",
+    "price": 299.99,
+    "category": "mens-watches"
+  },
+  {
+    "title": "Slim Diamond Watch",
+    "description": "Ultra slim watch with diamond markers.",
+    "price": 599.99,
+    "category": "womens-watches"
+  },
+  {
+    "title": "Rose Gold Smart Watch",
+    "description": "Rose gold smartwatch for women.",
+    "price": 249.99,
+    "category": "womens-watches"
+  },
+  {
+    "title": "Floral Strap Watch",
+    "description": "Elegant watch with floral leather strap.",
+    "price": 119.99,
+    "category": "womens-watches"
+  },
+  {
+    "title": "Ceramic White Watch",
+    "description": "Minimalist ceramic white watch.",
+    "price": 179.99,
+    "category": "womens-watches"
+  },
+  {
+    "title": "Tote Bag",
+    "description": "Large canvas tote bag with inner pockets.",
+    "price": 39.99,
+    "category": "womens-bags"
+  },
+  {
+    "title": "Leather Crossbody Bag",
+    "description": "Compact leather crossbody bag.",
+    "price": 69.99,
+    "category": "womens-bags"
+  },
+  {
+    "title": "Backpack",
+    "description": "Stylish backpack with laptop compartment.",
+    "price": 59.99,
+    "category": "womens-bags"
+  },
+  {
+    "title": "Clutch Evening Bag",
+    "description": "Beaded clutch bag for evening events.",
+    "price": 44.99,
+    "category": "womens-bags"
+  },
+  {
+    "title": "Bucket Bag",
+    "description": "Trendy bucket bag with drawstring closure.",
+    "price": 54.99,
+    "category": "womens-bags"
+  },
+  {
+    "title": "Hiking Boots",
+    "description": "Waterproof hiking boots with ankle support.",
+    "price": 119.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Canvas Sneakers",
+    "description": "Classic canvas sneakers in white.",
+    "price": 44.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Formal Derby Shoes",
+    "description": "Polished leather Derby shoes.",
+    "price": 99.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Chelsea Boots",
+    "description": "Classic Chelsea boots in brown leather.",
+    "price": 109.99,
+    "category": "mens-shoes"
+  },
+  {
+    "title": "Slim Fit Chinos",
+    "description": "Slim fit chino trousers in beige.",
+    "price": 39.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Henley Long Sleeve",
+    "description": "Casual henley shirt with button placket.",
+    "price": 27.99,
+    "category": "mens-shirts"
+  },
+  {
+    "title": "Oversized Hoodie",
+    "description": "Comfortable oversized hoodie in fleece.",
+    "price": 44.99,
+    "category": "tops"
+  },
+  {
+    "title": "Bodysuit",
+    "description": "Fitted bodysuit with snap closure.",
+    "price": 22.99,
+    "category": "tops"
+  },
+  {
+    "title": "Off-Shoulder Top",
+    "description": "Trendy off-shoulder top in jersey fabric.",
+    "price": 26.99,
+    "category": "tops"
+  },
+  {
+    "title": "Denim Jacket",
+    "description": "Classic blue denim jacket.",
+    "price": 59.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Pleated Skirt",
+    "description": "Elegant pleated midi skirt.",
+    "price": 34.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Trench Coat",
+    "description": "Classic double-breasted trench coat.",
+    "price": 99.99,
+    "category": "womens-dresses"
+  },
+  {
+    "title": "Hoop Earrings",
+    "description": "Gold plated hoop earrings.",
+    "price": 29.99,
+    "category": "womens-jewellery"
+  },
+  {
+    "title": "Tennis Bracelet",
+    "description": "Crystal tennis bracelet in silver tone.",
+    "price": 49.99,
+    "category": "womens-jewellery"
+  }
+]
