@@ -38,7 +38,11 @@ class ProductController {
         return;
       }
       res.json(product);
-    } catch (error) {
+    } catch (error: any) {
+      if (error.name === "CastError") {
+        res.status(400).json({ message: "Invalid product ID" });
+        return;
+      }
       res.status(500).json({ message: "Internal server error" });
     }
   }
@@ -79,7 +83,11 @@ class ProductController {
       const productData = req.body as Omit<IProduct, "_id">;
       const newProduct = await this.service.addProduct(productData);
       res.status(201).json(newProduct);
-    } catch (error) {
+    } catch (error: any) {
+      if (error.name === "ValidationError") {
+        res.status(400).json({ message: error.message });
+        return;
+      }
       res.status(500).json({ message: "Internal server error" });
     }
   }

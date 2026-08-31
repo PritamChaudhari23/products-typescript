@@ -1,7 +1,7 @@
 import axios from "axios";
 import type { Product, ProductList, NewProduct } from "./types";
 
-const BASE_URL = "https://dummyjson.com/products";
+const BASE_URL = "http://localhost:5000/products";
 
 const axiosInstance = axios.create({
   baseURL: BASE_URL,
